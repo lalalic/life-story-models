@@ -1,0 +1,184 @@
+{
+ "version": "v1",
+ "packs": [
+  {
+   "id": "hear",
+   "bytes": 475937126,
+   "files": [
+    {
+     "path": "hear-chuan/model.int8.onnx",
+     "bytes": 238429929,
+     "sha256": "53813ee1d41722cc6370a571c887e6d0b391d25b8312cf714a31af85ea603812",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/hear-chuan.model.int8.onnx",
+       "bytes": 238429929,
+       "sha256": "53813ee1d41722cc6370a571c887e6d0b391d25b8312cf714a31af85ea603812"
+      }
+     ]
+    },
+    {
+     "path": "hear-chuan/tokens.txt",
+     "bytes": 75756,
+     "sha256": "59aba8873a2ed1e122c25fee421e25f283b63290efbde85c1f01a853d83cb6e6",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/hear-chuan.tokens.txt",
+       "bytes": 75756,
+       "sha256": "59aba8873a2ed1e122c25fee421e25f283b63290efbde85c1f01a853d83cb6e6"
+      }
+     ]
+    },
+    {
+     "path": "hear-all/model.int8.onnx",
+     "bytes": 237115547,
+     "sha256": "12ca1a2ae7ecf3e0019ef2822307ee0b5cadc9196569e379b4c4026f8205276d",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/hear-all.model.int8.onnx",
+       "bytes": 237115547,
+       "sha256": "12ca1a2ae7ecf3e0019ef2822307ee0b5cadc9196569e379b4c4026f8205276d"
+      }
+     ]
+    },
+    {
+     "path": "hear-all/tokens.txt",
+     "bytes": 315894,
+     "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/hear-all.tokens.txt",
+       "bytes": 315894,
+       "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "bytes": 2740937888,
+   "files": [
+    {
+     "path": "words.gguf",
+     "bytes": 2740937888,
+     "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/words.gguf.part1",
+       "bytes": 1900000000,
+       "sha256": "68050990f554e344b90b9523938e49f25dcf2decd8842cd379ae5eda99c38885"
+      },
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/words.gguf.part2",
+       "bytes": 840937888,
+       "sha256": "a77f712961738ed6955ce82616e52712d8a25c0a30ad694a3f07ad01f318d06d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speak",
+   "bytes": 1998823422,
+   "files": [
+    {
+     "path": "speak/cosyvoice3-llm-q8_0.gguf",
+     "bytes": 973490560,
+     "sha256": "a1a4b925359719fae8e3ff021014dc917b999ba6a1b4b1376caef6be959e8b02",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/speak.cosyvoice3-llm-q8_0.gguf",
+       "bytes": 973490560,
+       "sha256": "a1a4b925359719fae8e3ff021014dc917b999ba6a1b4b1376caef6be959e8b02"
+      }
+     ]
+    },
+    {
+     "path": "speak/cosyvoice3-flow-f16.gguf",
+     "bytes": 669940640,
+     "sha256": "22dd7561deaf4838b5d911ac83b29b2f4995f286a852c75e217d20d32502ccbc",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/speak.cosyvoice3-flow-f16.gguf",
+       "bytes": 669940640,
+       "sha256": "22dd7561deaf4838b5d911ac83b29b2f4995f286a852c75e217d20d32502ccbc"
+      }
+     ]
+    },
+    {
+     "path": "speak/cosyvoice3-hift-f16.gguf",
+     "bytes": 48227488,
+     "sha256": "cfb1b37606be7fad3f32d2e3c7c4fc8a41e3f0caaea158cd11ff7e8eaf449e56",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/speak.cosyvoice3-hift-f16.gguf",
+       "bytes": 48227488,
+       "sha256": "cfb1b37606be7fad3f32d2e3c7c4fc8a41e3f0caaea158cd11ff7e8eaf449e56"
+      }
+     ]
+    },
+    {
+     "path": "speak/cosyvoice3-s3tok-q8_0.gguf",
+     "bytes": 275421536,
+     "sha256": "7cc4968b010bac6e41cce317ae8a59a702883446140761fd323d91ce99803953",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/speak.cosyvoice3-s3tok-q8_0.gguf",
+       "bytes": 275421536,
+       "sha256": "7cc4968b010bac6e41cce317ae8a59a702883446140761fd323d91ce99803953"
+      }
+     ]
+    },
+    {
+     "path": "speak/cosyvoice3-campplus-f32.gguf",
+     "bytes": 27530656,
+     "sha256": "6844883ee7b9c73e029369a2428fd48657b48111a2ca087662bf538e4ac1388f",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/speak.cosyvoice3-campplus-f32.gguf",
+       "bytes": 27530656,
+       "sha256": "6844883ee7b9c73e029369a2428fd48657b48111a2ca087662bf538e4ac1388f"
+      }
+     ]
+    },
+    {
+     "path": "speak/voice.gguf",
+     "bytes": 33600,
+     "sha256": "c525ab5bc0174a6ad18e2a385b338062fa5bc01ac91387674fcf69da7d46a6e8",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/speak.voice.gguf",
+       "bytes": 33600,
+       "sha256": "c525ab5bc0174a6ad18e2a385b338062fa5bc01ac91387674fcf69da7d46a6e8"
+      }
+     ]
+    },
+    {
+     "path": "speak/vocab.json",
+     "bytes": 2776833,
+     "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/speak.vocab.json",
+       "bytes": 2776833,
+       "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+     ]
+    },
+    {
+     "path": "speak/merges.txt",
+     "bytes": 1402109,
+     "sha256": "ac8ff86a72bee70828fbc1119bc4398c6f3a9a6e490d7b0dbe917be025478bd0",
+     "parts": [
+      {
+       "url": "https://github.com/lalalic/life-story-models/releases/download/v1/speak.merges.txt",
+       "bytes": 1402109,
+       "sha256": "ac8ff86a72bee70828fbc1119bc4398c6f3a9a6e490d7b0dbe917be025478bd0"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
